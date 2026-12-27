@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ARA 5216 Organizer Metal Recycling">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#9a3412"/></linearGradient></defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <circle cx="1040" cy="70" r="90" fill="#fdba74" opacity="0.25"/><circle cx="1120" cy="230" r="60" fill="#cbd5e1" opacity="0.3"/>
+  <text x="70" y="125" font-family="Verdana, sans-serif" font-size="72" font-weight="bold" fill="#ffffff">ARA 5216</text>
+  <text x="72" y="185" font-family="Verdana, sans-serif" font-size="36" fill="#ffedd5">Organizer · Metal Recycling</text>
+  <text x="72" y="235" font-family="Verdana, sans-serif" font-size="24" fill="#e2e8f0">Crystal core · local-first · EN / PT / ES</text>
+</svg>
